@@ -4,6 +4,11 @@ eureka:
     fetch-registry: true
 
 spring:
+  application:
+      jwt:
+        secret-key: mgxkYkMW829scNrW8AzGLqG1xFQFFkeLdvdvv23423432bbrgtbtrgb342423
+        token-expiration:
+          access: 600000
   cloud:
     gateway:
       routes:
