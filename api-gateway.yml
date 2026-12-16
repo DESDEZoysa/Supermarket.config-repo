@@ -22,8 +22,8 @@ spring:
           predicates:
             - Path=/inventory/**
         
-        - id: auth-server
-          uri: lb://auth-server
+        - id: user-management
+          uri: lb://user-management
           predicates:
             - Path=/auth/**
 
