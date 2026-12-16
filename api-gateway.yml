@@ -10,6 +10,10 @@ spring:
         secret-key: mgxkYkMW829scNrW8AzGLqG1xFQFFkeLdvdvv23423432bbrgtbtrgb342423
         token-expiration:
           access: 600000
+  datasource:
+    username: postgres
+    password: eranga@123
+    url: jdbc:postgresql://localhost:5432/supermarket
   cloud:
     gateway:
       routes:
